@@ -1,0 +1,19 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Configurações locais
+.vscode/
+.env
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Dataset externo
+data/Crop_recommendation.csv
